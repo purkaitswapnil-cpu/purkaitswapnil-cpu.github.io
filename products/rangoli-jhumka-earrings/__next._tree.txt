@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/011lm0q79g7di.css","style"]
+:HL["/_next/static/chunks/1lxq2b8eog-2q.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"rangoli-jhumka-earrings","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"products","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
-0:{"b":"CRXXfK0dwS96KfRy-Vim6","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"nRC2_ykEYGJT5mZ9zDIjo","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
