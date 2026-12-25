@@ -1,6 +1,7 @@
 User-Agent: *
 Allow: /
 Disallow: /api/
+Disallow: /edit
 Disallow: /checkout
 Disallow: /cart
 Disallow: /order/
