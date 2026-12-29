@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/1hyqb7t2jtg33.css","style"]
+:HL["/_next/static/chunks/1fud-j_im5rnh.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"dandelion-pendant-0613","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"products","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":131072,"c":"$Q2"}]]
-0:{"b":"15zQK8_2cerwqa-5giGox","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"k_4uWs3zUukhzA85Nz9PF","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
